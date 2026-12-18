@@ -57,7 +57,8 @@ daten/
 Textformat: Zeile 1 enthält die Sequenzen, Zeile 2 die 52 Spaltenköpfe, danach
 folgt je Zeile ein Design.
 
-- **15 000 Designs** — 9 000 mit N-terminaler, 6 000 mit C-terminaler Verankerung
+- **15 000 Designs**, davon 9 000 mit N-terminaler und 6 000 mit C-terminaler
+  Verankerung
 - **Rosetta-Spalten**, u. a. `total_score`, `dG_separated`, `dG_separated/dSASAx100`,
   `dSASA_int`, `hbonds_int`, `sc_value`
 - **AlphaFold2-Spalten**, u. a. `plddt_binder`, `plddt_target`, `pae_interaction`,
@@ -67,7 +68,7 @@ folgt je Zeile ein Design.
   rekonstruiert.
 
 > **Wichtig für die Nachnutzung:** Die Spalte `packstat` existiert, ist aber für
-> alle 15 000 Designs `0.000` — sie wurde in diesem Lauf nicht berechnet. Sie darf
+> alle 15 000 Designs `0.000`. Sie wurde in diesem Lauf nicht berechnet und darf
 > nicht als Maß der Packungsdichte gelesen werden. Die Arbeit diskutiert diese
 > Lücke in Kapitel 6.
 
